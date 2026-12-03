@@ -217,6 +217,11 @@
     },
     {
         "Songs": [
+            { "Pitch": 1, "Title": "My Parasol (feat. Nairobi)" },
+            { "Pitch": 1, "Title": "You Don't Know", "SoundID": 78178158791644 },
+            { "Pitch": 1, "Title": "Ctrl (feat. llaria DB)", "SoundID": 131554061972721 },
+            { "Pitch": 1, "Title": "Alpha Omega", "SoundID": 85059058176164 },
+            { "Pitch": 1, "Title": "Cognition", "SoundID": 105123775520931 },
             { "Pitch": 1, "Title": "Infinite Motion (Deep House)", "SoundID": 84023323693657 },
             { "Pitch": 1, "Title": "Latin House me", "SoundID": 89053302014549 },
             { "Pitch": 1, "Title": "Analog Drive A", "SoundID": 1847866811 },
@@ -273,6 +278,11 @@
     },
     {
         "Songs": [
+            { "Pitch": 1, "Title": "Somewhere In-Between", "SoundID": 125336691651315 },
+            { "Pitch": 1, "Title": "The Cook Up", "SoundID": 71331951178277 },
+            { "Pitch": 1, "Title": "Back On Top", "SoundID": 98824067750628 },
+            { "Pitch": 1, "Title": "Not The Same", "SoundID": 136019281515724 },
+            { "Pitch": 1, "Title": "Head Phones", "SoundID": 91531546659351 },
             { "Pitch": 1, "Title": "Habibit Albi / حبيبة قلبي", "SoundID": 102369793405358 },
             { "Pitch": 1, "Title": "Breaking Bad Beat", "SoundID": 15411892818 },
             { "Pitch": 0.9, "Title": "Kevin Macleod - Latin Industries", "SoundID": 113042071176768 },
@@ -302,7 +312,7 @@
             { "Pitch": 1, "Title": "Gymnopedie No. 1", "SoundID": 9045766377 },
             { "Pitch": 1, "Title": "Game Lobby Alternate", "SoundID": 140228184971194 }
         ],
-        "PageName": "Popular"
+        "PageName": "Pop / APM / Monstercat / Hip-Hop"
     },
     {
         "Songs": [
