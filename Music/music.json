@@ -217,7 +217,7 @@
     },
     {
         "Songs": [
-            { "Pitch": 1, "Title": "My Parasol (feat. Nairobi)" },
+            { "Pitch": 1, "Title": "My Parasol (feat. Nairobi)", "SoundID": 94901019712523 },
             { "Pitch": 1, "Title": "You Don't Know", "SoundID": 78178158791644 },
             { "Pitch": 1, "Title": "Ctrl (feat. llaria DB)", "SoundID": 131554061972721 },
             { "Pitch": 1, "Title": "Alpha Omega", "SoundID": 85059058176164 },
