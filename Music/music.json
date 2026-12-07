@@ -352,6 +352,7 @@
     },
     {
         "Songs": [
+            { "Pitch": 1, "Title": "Depëché Mode - Enjoy The Silence", "SoundID": 123383969539251 },
             { "Pitch": 1, "Title": "Just The Way You Are", "SoundID": 99625682843508 },
             { "Pitch": 1, "Title": "Outrun The Nightmare", "SoundID": 45819151 },
             { "Pitch": 1, "Title": "MEGALOVANIA", "SoundID": 116843623732343 },
